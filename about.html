@@ -28,7 +28,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@500..600&amp;family=Mukta:wght@400;500&amp;family=Poppins:wght@500&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400..600&amp;family=Plus+Jakarta+Sans:wght@500..600&amp;family=Poppins:wght@600&amp;display=swap"
     />
     <link rel="stylesheet" href="css/style.css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.js"></script>
@@ -241,12 +241,11 @@
               <p>
                 खेलकुद व्यवस्थापन, सामाजिक अभियान, संस्थागत नेतृत्व तथा
                 व्यवसायमा सक्रिय रहँदै आउनुभएका उहाँ सार्वजनिक जीवनमा विभिन्न
-                जिम्मेवारी निर्वाह गर्दै आउनुभएको छ। उहाँ विवाहित हुनुहुन्छ र एक
-                छोरा तथा एक छोरीका पिता हुनुहुन्छ।
+                जिम्मेवारी निर्वाह गर्दै आउनुभएको छ।
               </p>
             </div>
           </div>
-          <dl class="facts grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <dl class="facts grid md:grid-cols-3 gap-6">
             <div class="fact" data-reveal>
               <dt>
                 <svg class="icon" aria-hidden="true">
@@ -269,14 +268,6 @@
                 >बसोबास
               </dt>
               <dd>बुढानीलकण्ठ नगरपालिका वडा&nbsp;नं.&nbsp;१२</dd>
-            </div>
-            <div class="fact" data-reveal>
-              <dt>
-                <svg class="icon" aria-hidden="true">
-                  <use href="#i-users" /></svg
-                >परिवार
-              </dt>
-              <dd>विवाहित, एक छोरा तथा एक छोरी</dd>
             </div>
           </dl>
         </div>
@@ -420,7 +411,7 @@
 
       <section id="shiksha" class="section bg-ice" aria-labelledby="shiksha-t">
         <div class="wrap">
-          <div class="sec-head">
+          <div class="edu-head">
             <h2 class="title" id="shiksha-t" data-reveal>शैक्षिक पृष्ठभूमि</h2>
             <p class="intro" data-reveal>
               शिक्षालाई व्यक्तिगत क्षमता विकास र सामाजिक रूपान्तरणको महत्वपूर्ण
@@ -429,20 +420,9 @@
               गर्ने उद्देश्यले उहाँले उच्च शिक्षालाई निरन्तरता दिँदै आउनुभएको छ।
             </p>
           </div>
-          <ol class="stack" style="--n: 2">
-            <li class="stack-item" style="--i: 0">
-              <article class="stack-card">
-                <div class="stack-text">
-                  <p class="stack-top">
-                    <span class="stack-num" aria-hidden="true">१</span>
-                  </p>
-                  <h3>विद्यालय तह</h3>
-                  <p>
-                    भट्टराईले आफ्नो विद्यालय तहको शिक्षा महेन्द्र बौद्ध माध्यमिक
-                    विद्यालयबाट हासिल गर्नुभएको हो।
-                  </p>
-                </div>
-                <figure class="stack-photo">
+          <ol class="edu">
+            <li class="edu-step" data-reveal>
+              <figure class="edu-photo">
                   <img
                     style="object-position: 50% 5%"
                     src="assets/img/p08_00.webp"
@@ -458,21 +438,16 @@
                     decoding="async"
                   />
                 </figure>
-              </article>
-            </li>
-            <li class="stack-item" style="--i: 1">
-              <article class="stack-card">
-                <div class="stack-text">
-                  <p class="stack-top">
-                    <span class="stack-num" aria-hidden="true">२</span>
-                  </p>
-                  <h3>स्नातक तह</h3>
+              <div class="edu-text">
+                <h3>विद्यालय तह</h3>
                   <p>
-                    विद्यालय शिक्षापछि उच्च शिक्षालाई निरन्तरता दिँदै उहाँले
-                    स्नातक तह पूरा गर्नुभएको छ।
+                    भट्टराईले आफ्नो विद्यालय तहको शिक्षा महेन्द्र बौद्ध माध्यमिक
+                    विद्यालयबाट हासिल गर्नुभएको हो।
                   </p>
-                </div>
-                <figure class="stack-photo">
+              </div>
+            </li>
+            <li class="edu-step" data-reveal>
+              <figure class="edu-photo">
                   <img
                     style="object-position: 60% 50%"
                     src="assets/img/p03_00.webp"
@@ -488,7 +463,13 @@
                     decoding="async"
                   />
                 </figure>
-              </article>
+              <div class="edu-text">
+                <h3>स्नातक तह</h3>
+                  <p>
+                    विद्यालय शिक्षापछि उच्च शिक्षालाई निरन्तरता दिँदै उहाँले
+                    स्नातक तह पूरा गर्नुभएको छ।
+                  </p>
+              </div>
             </li>
           </ol>
         </div>
