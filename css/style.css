@@ -167,13 +167,15 @@ main:focus { outline: 0; }
 .tags li:nth-child(2) { left: 86%; top: 19%; translate: -50% -50%; }
 .tags li:nth-child(3) { left: 90%; top: 54%; translate: -50% -50%; }
 @media (max-width: 767px) {
+  :root { --head-h: 5.75rem; }
+  .head-row { padding-top: .75rem; }
   .hero-in { overflow-x: clip; }
   /* Name on one line, and the photo takes the height left on screen */
-  .hero h1 { padding-top: 1rem; font-size: min((100vw - 2.5rem) / 7.8, 4.25rem); white-space: nowrap; }
-  .hero-copy { padding-block: .5rem 1rem; }
-  .hero-intro { margin-block: .75rem 1.25rem; }
-  .hero .socials { margin-top: 1rem; padding-top: .5rem; }
-  .hero-side { width: min(100%, clamp(15rem, (100svh - 32rem) * .96, 26rem)); }
+  .hero h1 { padding-top: 3rem; font-size: min((100vw - 2.5rem) / 7.8, 4.25rem); white-space: nowrap; }
+  .hero-copy { padding-block: 1.5rem 2rem; }
+  .hero-intro { margin-block: 1.75rem 2.25rem; }
+  .hero .socials { margin-top: 2rem; padding-top: 1.5rem; }
+  .hero-side { width: min(100%, clamp(15rem, (100svh - 40rem) * .96, 26rem)); }
   .tags li { width: 5.5rem; height: 5.5rem; font-size: .9375rem; }
   .tags li:nth-child(1) { left: 0; top: auto; bottom: 1.5rem; translate: none; }
   .tags li:nth-child(2) { left: auto; right: 0; top: auto; bottom: 1.5rem; translate: none; }
@@ -287,6 +289,7 @@ main:focus { outline: 0; }
 .banner h1 { color: inherit; font-size: clamp(2.25rem, 4.5vw, 3.5rem); }
 /* Equal padding top and bottom keeps the content centred and clear of the header */
 .banner-in { position: relative; display: grid; align-content: center; min-height: 18.75rem; padding-block: calc(var(--head-h) + .5rem); }
+@media (max-width: 767px) { .banner-in { padding-block: calc(var(--head-h) + 2rem) 3.5rem; } }
 .crumbs { display: flex; flex-wrap: wrap; align-items: center; margin-bottom: .75rem; font: 500 1.125rem/1.6 var(--ui); }
 .crumbs li + li::before { content: '/'; margin-inline: .75rem; color: var(--sky); }
 .crumbs a { display: inline-flex; align-items: center; min-width: 2.75rem; min-height: 2.75rem; color: var(--sky); text-decoration: underline; text-underline-offset: .3em; text-decoration-thickness: 1px; }
